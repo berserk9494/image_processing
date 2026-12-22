@@ -596,7 +596,9 @@ Suggested order: 01 → 02 → 03 → 05 → 06 → 07; notebook 04 (frequency d
 
 ## License and Attribution
 
-This project is released under the [MIT License](LICENSE) (Copyright 2026 Ruslan).
+The source code in this project is released under the [MIT License](LICENSE) (Copyright 2026 Ruslan).
+
+The license does **not** cover the sample images and datasets. They belong to their respective owners and are included for research and demonstration only. If you own an image and want it removed, please open an issue.
 
 If you use this code or results in academic work, please cite the original papers listed in [References](#references).
 
